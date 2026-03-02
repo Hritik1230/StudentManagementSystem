@@ -1,0 +1,40 @@
+--- Student Management System ---
+1. Add Student
+2. View Students
+3. Search Student
+4. Delete Student
+5. Exit
+Enter your choice: 1     
+Enter ID: 01
+Enter Name: Hritik
+Enter Age: 21
+Enter Course: Full Stack Developer
+? Student Added Successfully!
+
+--- Student Management System ---
+1. Add Student
+2. View Students
+3. Search Student
+4. Delete Student
+5. Exit
+Enter your choice: 2
+ID: 1, Name: Hritik, Age: 21, Course: Full Stack Developer
+
+--- Student Management System ---
+1. Add Student
+2. View Students
+3. Search Student
+4. Delete Student
+5. Exit
+Enter your choice: 3
+Enter Student ID to search: 01
+ID: 1, Name: Hritik, Age: 21, Course: Full Stack Developer
+
+--- Student Management System ---
+1. Add Student
+2. View Students
+3. Search Student
+4. Delete Student
+5. Exit
+Enter your choice: 5
+Exiting...
